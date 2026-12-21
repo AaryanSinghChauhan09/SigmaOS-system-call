@@ -7,7 +7,7 @@ description = "system-call — syscall inspection and tracing summaries"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-system-call"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
