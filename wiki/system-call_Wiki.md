@@ -1,6 +1,6 @@
 # SigmaOS-system-call Component Wiki
 
-System call component for SigmaOS
+system-call — syscall inspection and tracing summaries
 
 ## Component contract
 
