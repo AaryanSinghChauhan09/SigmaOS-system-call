@@ -3,7 +3,7 @@ name = "SigmaOS-system-call"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "System call component for SigmaOS"
+description = "system-call — syscall inspection and tracing summaries"
 upstream = []
 
 [contract]
