@@ -4,7 +4,7 @@ system-call — syscall inspection and tracing summaries
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-system-call`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
