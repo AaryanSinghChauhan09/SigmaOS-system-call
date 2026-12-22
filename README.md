@@ -1,6 +1,6 @@
 # SigmaOS-system-call
 
-- **Description:** System call component for SigmaOS
+- **Description:** system-call — syscall inspection and tracing summaries
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~882 non-empty LOC
 - **Tests:** `tests/` present
