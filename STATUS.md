@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** system-call — syscall inspection and tracing summaries
+- **Description:** Syscall inspection and tracing summaries
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-system-call` · Version `0.1.0` · Kind `system_core` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

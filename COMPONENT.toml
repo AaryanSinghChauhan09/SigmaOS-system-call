@@ -3,7 +3,7 @@ name = "SigmaOS-system-call"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "system-call — syscall inspection and tracing summaries"
+description = "Syscall inspection and tracing summaries"
 license = "GPL-3.0-or-later"
 upstream = []
 

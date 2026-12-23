@@ -3,7 +3,7 @@ name = "SigmaOS-system-call"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "system-call — syscall inspection and tracing summaries"
+description = "Syscall inspection and tracing summaries"
 
 [lib]
 name = "system_call"
